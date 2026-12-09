@@ -1,0 +1,7 @@
+services:
+  tester-app:
+    container_name: python-use
+    build: .
+    volumes:
+      - .:/app
+    tty: true
